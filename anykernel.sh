@@ -4,14 +4,14 @@
 ### AnyKernel setup
 # Global properties
 properties() { '
-kernel.string=Anya Kernel for android12-5.10 devices by AnyaPrjkt (@Anyaanasera)
-do.devicecheck=0
+kernel.string=Moon OSS Kernel for Redmi 13 (android12-5.10) by AnyaPrjkt (@Anyaanasera)
+do.devicecheck=1
 do.modules=0
 do.systemless=1
 do.cleanup=1
 do.cleanuponabort=0
-device.name1=
-device.name2=
+device.name1=moon
+device.name2=tides
 supported.versions=
 supported.patchlevels=
 supported.vendorpatchlevels=
