@@ -4,7 +4,7 @@
 ### AnyKernel setup
 # Global properties
 properties() { '
-kernel.string=Moon OSS Kernel for Redmi 13 (android12-5.10) by AnyaPrjkt (@Anyaanasera)
+kernel.string=AnyaKernel-OSS for Redmi 13 (android12-5.10) by AnyaPrjkt (@Anyaanasera)
 do.devicecheck=1
 do.modules=0
 do.systemless=1
